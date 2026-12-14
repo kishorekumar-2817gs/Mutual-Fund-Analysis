@@ -9,7 +9,7 @@ Dep. Variable:                      y   R-squared:                       0.834
 Model:                            OLS   Adj. R-squared:                  0.833
 Method:                 Least Squares   F-statistic:                     593.0
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.65e-48
-Time:                        01:17:05   Log-Likelihood:                 306.88
+Time:                        02:20:21   Log-Likelihood:                 306.88
 No. Observations:                 120   AIC:                            -609.8
 Df Residuals:                     118   BIC:                            -604.2
 Df Model:                           1                                         
@@ -36,7 +36,7 @@ Dep. Variable:                      y   R-squared:                       0.834
 Model:                            OLS   Adj. R-squared:                  0.833
 Method:                 Least Squares   F-statistic:                     163.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.10e-24
-Time:                        01:17:05   Log-Likelihood:                 306.88
+Time:                        02:20:21   Log-Likelihood:                 306.88
 No. Observations:                 120   AIC:                            -609.8
 Df Residuals:                     118   BIC:                            -604.2
 Df Model:                           1                                         
@@ -67,7 +67,7 @@ Dep. Variable:                      y   R-squared:                       0.838
 Model:                            OLS   Adj. R-squared:                  0.835
 Method:                 Least Squares   F-statistic:                     302.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.79e-47
-Time:                        01:17:05   Log-Likelihood:                 308.31
+Time:                        02:20:21   Log-Likelihood:                 308.31
 No. Observations:                 120   AIC:                            -610.6
 Df Residuals:                     117   BIC:                            -602.3
 Df Model:                           2                                         
@@ -95,7 +95,7 @@ Dep. Variable:                      y   R-squared:                       0.838
 Model:                            OLS   Adj. R-squared:                  0.835
 Method:                 Least Squares   F-statistic:                     142.3
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.69e-32
-Time:                        01:17:05   Log-Likelihood:                 308.31
+Time:                        02:20:21   Log-Likelihood:                 308.31
 No. Observations:                 120   AIC:                            -610.6
 Df Residuals:                     117   BIC:                            -602.3
 Df Model:                           2                                         
@@ -127,7 +127,7 @@ Dep. Variable:                      y   R-squared:                       0.870
 Model:                            OLS   Adj. R-squared:                  0.866
 Method:                 Least Squares   F-statistic:                     192.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.17e-50
-Time:                        01:17:05   Log-Likelihood:                 321.64
+Time:                        02:20:21   Log-Likelihood:                 321.64
 No. Observations:                 120   AIC:                            -633.3
 Df Residuals:                     115   BIC:                            -619.3
 Df Model:                           4                                         
@@ -157,7 +157,7 @@ Dep. Variable:                      y   R-squared:                       0.870
 Model:                            OLS   Adj. R-squared:                  0.866
 Method:                 Least Squares   F-statistic:                     121.9
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.09e-40
-Time:                        01:17:05   Log-Likelihood:                 321.64
+Time:                        02:20:21   Log-Likelihood:                 321.64
 No. Observations:                 120   AIC:                            -633.3
 Df Residuals:                     115   BIC:                            -619.3
 Df Model:                           4                                         
@@ -191,7 +191,7 @@ Dep. Variable:                      y   R-squared:                       0.801
 Model:                            OLS   Adj. R-squared:                  0.800
 Method:                 Least Squares   F-statistic:                     476.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.05e-43
-Time:                        01:17:05   Log-Likelihood:                 286.60
+Time:                        02:20:21   Log-Likelihood:                 286.60
 No. Observations:                 120   AIC:                            -569.2
 Df Residuals:                     118   BIC:                            -563.6
 Df Model:                           1                                         
@@ -218,7 +218,7 @@ Dep. Variable:                      y   R-squared:                       0.801
 Model:                            OLS   Adj. R-squared:                  0.800
 Method:                 Least Squares   F-statistic:                     195.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           8.47e-27
-Time:                        01:17:05   Log-Likelihood:                 286.60
+Time:                        02:20:21   Log-Likelihood:                 286.60
 No. Observations:                 120   AIC:                            -569.2
 Df Residuals:                     118   BIC:                            -563.6
 Df Model:                           1                                         
@@ -249,7 +249,7 @@ Dep. Variable:                      y   R-squared:                       0.802
 Model:                            OLS   Adj. R-squared:                  0.799
 Method:                 Least Squares   F-statistic:                     237.0
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.08e-42
-Time:                        01:17:05   Log-Likelihood:                 286.77
+Time:                        02:20:21   Log-Likelihood:                 286.77
 No. Observations:                 120   AIC:                            -567.5
 Df Residuals:                     117   BIC:                            -559.2
 Df Model:                           2                                         
@@ -277,7 +277,7 @@ Dep. Variable:                      y   R-squared:                       0.802
 Model:                            OLS   Adj. R-squared:                  0.799
 Method:                 Least Squares   F-statistic:                     140.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.80e-32
-Time:                        01:17:05   Log-Likelihood:                 286.77
+Time:                        02:20:21   Log-Likelihood:                 286.77
 No. Observations:                 120   AIC:                            -567.5
 Df Residuals:                     117   BIC:                            -559.2
 Df Model:                           2                                         
@@ -309,7 +309,7 @@ Dep. Variable:                      y   R-squared:                       0.847
 Model:                            OLS   Adj. R-squared:                  0.842
 Method:                 Least Squares   F-statistic:                     159.1
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.63e-46
-Time:                        01:17:05   Log-Likelihood:                 302.22
+Time:                        02:20:21   Log-Likelihood:                 302.22
 No. Observations:                 120   AIC:                            -594.4
 Df Residuals:                     115   BIC:                            -580.5
 Df Model:                           4                                         
@@ -339,7 +339,7 @@ Dep. Variable:                      y   R-squared:                       0.847
 Model:                            OLS   Adj. R-squared:                  0.842
 Method:                 Least Squares   F-statistic:                     100.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.25e-36
-Time:                        01:17:05   Log-Likelihood:                 302.22
+Time:                        02:20:21   Log-Likelihood:                 302.22
 No. Observations:                 120   AIC:                            -594.4
 Df Residuals:                     115   BIC:                            -580.5
 Df Model:                           4                                         
@@ -373,7 +373,7 @@ Dep. Variable:                      y   R-squared:                       0.861
 Model:                            OLS   Adj. R-squared:                  0.860
 Method:                 Least Squares   F-statistic:                     733.9
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.76e-52
-Time:                        01:17:05   Log-Likelihood:                 322.61
+Time:                        02:20:22   Log-Likelihood:                 322.61
 No. Observations:                 120   AIC:                            -641.2
 Df Residuals:                     118   BIC:                            -635.6
 Df Model:                           1                                         
@@ -400,7 +400,7 @@ Dep. Variable:                      y   R-squared:                       0.861
 Model:                            OLS   Adj. R-squared:                  0.860
 Method:                 Least Squares   F-statistic:                     168.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.76e-24
-Time:                        01:17:05   Log-Likelihood:                 322.61
+Time:                        02:20:22   Log-Likelihood:                 322.61
 No. Observations:                 120   AIC:                            -641.2
 Df Residuals:                     118   BIC:                            -635.6
 Df Model:                           1                                         
@@ -431,7 +431,7 @@ Dep. Variable:                      y   R-squared:                       0.866
 Model:                            OLS   Adj. R-squared:                  0.864
 Method:                 Least Squares   F-statistic:                     379.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.07e-52
-Time:                        01:17:05   Log-Likelihood:                 324.80
+Time:                        02:20:22   Log-Likelihood:                 324.80
 No. Observations:                 120   AIC:                            -643.6
 Df Residuals:                     117   BIC:                            -635.2
 Df Model:                           2                                         
@@ -459,7 +459,7 @@ Dep. Variable:                      y   R-squared:                       0.866
 Model:                            OLS   Adj. R-squared:                  0.864
 Method:                 Least Squares   F-statistic:                     174.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.49e-36
-Time:                        01:17:05   Log-Likelihood:                 324.80
+Time:                        02:20:22   Log-Likelihood:                 324.80
 No. Observations:                 120   AIC:                            -643.6
 Df Residuals:                     117   BIC:                            -635.2
 Df Model:                           2                                         
@@ -491,7 +491,7 @@ Dep. Variable:                      y   R-squared:                       0.896
 Model:                            OLS   Adj. R-squared:                  0.892
 Method:                 Least Squares   F-statistic:                     247.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.66e-55
-Time:                        01:17:05   Log-Likelihood:                 339.76
+Time:                        02:20:22   Log-Likelihood:                 339.76
 No. Observations:                 120   AIC:                            -669.5
 Df Residuals:                     115   BIC:                            -655.6
 Df Model:                           4                                         
@@ -521,7 +521,7 @@ Dep. Variable:                      y   R-squared:                       0.896
 Model:                            OLS   Adj. R-squared:                  0.892
 Method:                 Least Squares   F-statistic:                     152.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.43e-45
-Time:                        01:17:05   Log-Likelihood:                 339.76
+Time:                        02:20:22   Log-Likelihood:                 339.76
 No. Observations:                 120   AIC:                            -669.5
 Df Residuals:                     115   BIC:                            -655.6
 Df Model:                           4                                         
@@ -555,7 +555,7 @@ Dep. Variable:                      y   R-squared:                       0.757
 Model:                            OLS   Adj. R-squared:                  0.755
 Method:                 Least Squares   F-statistic:                     366.9
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.18e-38
-Time:                        01:17:05   Log-Likelihood:                 294.69
+Time:                        02:20:22   Log-Likelihood:                 294.69
 No. Observations:                 120   AIC:                            -585.4
 Df Residuals:                     118   BIC:                            -579.8
 Df Model:                           1                                         
@@ -582,7 +582,7 @@ Dep. Variable:                      y   R-squared:                       0.757
 Model:                            OLS   Adj. R-squared:                  0.755
 Method:                 Least Squares   F-statistic:                     352.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.07e-37
-Time:                        01:17:05   Log-Likelihood:                 294.69
+Time:                        02:20:22   Log-Likelihood:                 294.69
 No. Observations:                 120   AIC:                            -585.4
 Df Residuals:                     118   BIC:                            -579.8
 Df Model:                           1                                         
@@ -613,7 +613,7 @@ Dep. Variable:                      y   R-squared:                       0.760
 Model:                            OLS   Adj. R-squared:                  0.756
 Method:                 Least Squares   F-statistic:                     185.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.18e-37
-Time:                        01:17:05   Log-Likelihood:                 295.59
+Time:                        02:20:22   Log-Likelihood:                 295.59
 No. Observations:                 120   AIC:                            -585.2
 Df Residuals:                     117   BIC:                            -576.8
 Df Model:                           2                                         
@@ -641,7 +641,7 @@ Dep. Variable:                      y   R-squared:                       0.760
 Model:                            OLS   Adj. R-squared:                  0.756
 Method:                 Least Squares   F-statistic:                     194.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.34e-38
-Time:                        01:17:05   Log-Likelihood:                 295.59
+Time:                        02:20:22   Log-Likelihood:                 295.59
 No. Observations:                 120   AIC:                            -585.2
 Df Residuals:                     117   BIC:                            -576.8
 Df Model:                           2                                         
@@ -673,7 +673,7 @@ Dep. Variable:                      y   R-squared:                       0.785
 Model:                            OLS   Adj. R-squared:                  0.778
 Method:                 Least Squares   F-statistic:                     105.2
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.69e-37
-Time:                        01:17:05   Log-Likelihood:                 302.25
+Time:                        02:20:22   Log-Likelihood:                 302.25
 No. Observations:                 120   AIC:                            -594.5
 Df Residuals:                     115   BIC:                            -580.6
 Df Model:                           4                                         
@@ -703,7 +703,7 @@ Dep. Variable:                      y   R-squared:                       0.785
 Model:                            OLS   Adj. R-squared:                  0.778
 Method:                 Least Squares   F-statistic:                     97.37
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.40e-36
-Time:                        01:17:05   Log-Likelihood:                 302.25
+Time:                        02:20:22   Log-Likelihood:                 302.25
 No. Observations:                 120   AIC:                            -594.5
 Df Residuals:                     115   BIC:                            -580.6
 Df Model:                           4                                         
@@ -737,7 +737,7 @@ Dep. Variable:                      y   R-squared:                       0.818
 Model:                            OLS   Adj. R-squared:                  0.817
 Method:                 Least Squares   F-statistic:                     531.7
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.57e-45
-Time:                        01:17:05   Log-Likelihood:                 289.27
+Time:                        02:20:22   Log-Likelihood:                 289.27
 No. Observations:                 120   AIC:                            -574.5
 Df Residuals:                     118   BIC:                            -569.0
 Df Model:                           1                                         
@@ -764,7 +764,7 @@ Dep. Variable:                      y   R-squared:                       0.818
 Model:                            OLS   Adj. R-squared:                  0.817
 Method:                 Least Squares   F-statistic:                     180.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.57e-25
-Time:                        01:17:05   Log-Likelihood:                 289.27
+Time:                        02:20:22   Log-Likelihood:                 289.27
 No. Observations:                 120   AIC:                            -574.5
 Df Residuals:                     118   BIC:                            -569.0
 Df Model:                           1                                         
@@ -795,7 +795,7 @@ Dep. Variable:                      y   R-squared:                       0.826
 Model:                            OLS   Adj. R-squared:                  0.823
 Method:                 Least Squares   F-statistic:                     276.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.36e-45
-Time:                        01:17:05   Log-Likelihood:                 291.68
+Time:                        02:20:22   Log-Likelihood:                 291.68
 No. Observations:                 120   AIC:                            -577.4
 Df Residuals:                     117   BIC:                            -569.0
 Df Model:                           2                                         
@@ -823,7 +823,7 @@ Dep. Variable:                      y   R-squared:                       0.826
 Model:                            OLS   Adj. R-squared:                  0.823
 Method:                 Least Squares   F-statistic:                     192.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           9.22e-38
-Time:                        01:17:05   Log-Likelihood:                 291.68
+Time:                        02:20:22   Log-Likelihood:                 291.68
 No. Observations:                 120   AIC:                            -577.4
 Df Residuals:                     117   BIC:                            -569.0
 Df Model:                           2                                         
@@ -855,7 +855,7 @@ Dep. Variable:                      y   R-squared:                       0.855
 Model:                            OLS   Adj. R-squared:                  0.849
 Method:                 Least Squares   F-statistic:                     168.9
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.62e-47
-Time:                        01:17:05   Log-Likelihood:                 302.58
+Time:                        02:20:22   Log-Likelihood:                 302.58
 No. Observations:                 120   AIC:                            -595.2
 Df Residuals:                     115   BIC:                            -581.2
 Df Model:                           4                                         
@@ -885,7 +885,7 @@ Dep. Variable:                      y   R-squared:                       0.855
 Model:                            OLS   Adj. R-squared:                  0.849
 Method:                 Least Squares   F-statistic:                     106.2
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.15e-37
-Time:                        01:17:05   Log-Likelihood:                 302.58
+Time:                        02:20:22   Log-Likelihood:                 302.58
 No. Observations:                 120   AIC:                            -595.2
 Df Residuals:                     115   BIC:                            -581.2
 Df Model:                           4                                         
@@ -919,7 +919,7 @@ Dep. Variable:                      y   R-squared:                       0.881
 Model:                            OLS   Adj. R-squared:                  0.880
 Method:                 Least Squares   F-statistic:                     873.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.24e-56
-Time:                        01:17:05   Log-Likelihood:                 328.93
+Time:                        02:20:22   Log-Likelihood:                 328.93
 No. Observations:                 120   AIC:                            -653.9
 Df Residuals:                     118   BIC:                            -648.3
 Df Model:                           1                                         
@@ -946,7 +946,7 @@ Dep. Variable:                      y   R-squared:                       0.881
 Model:                            OLS   Adj. R-squared:                  0.880
 Method:                 Least Squares   F-statistic:                     260.1
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.29e-31
-Time:                        01:17:05   Log-Likelihood:                 328.93
+Time:                        02:20:22   Log-Likelihood:                 328.93
 No. Observations:                 120   AIC:                            -653.9
 Df Residuals:                     118   BIC:                            -648.3
 Df Model:                           1                                         
@@ -977,7 +977,7 @@ Dep. Variable:                      y   R-squared:                       0.886
 Model:                            OLS   Adj. R-squared:                  0.884
 Method:                 Least Squares   F-statistic:                     455.1
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.41e-56
-Time:                        01:17:05   Log-Likelihood:                 331.56
+Time:                        02:20:22   Log-Likelihood:                 331.56
 No. Observations:                 120   AIC:                            -657.1
 Df Residuals:                     117   BIC:                            -648.8
 Df Model:                           2                                         
@@ -1005,7 +1005,7 @@ Dep. Variable:                      y   R-squared:                       0.886
 Model:                            OLS   Adj. R-squared:                  0.884
 Method:                 Least Squares   F-statistic:                     261.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.69e-44
-Time:                        01:17:05   Log-Likelihood:                 331.56
+Time:                        02:20:22   Log-Likelihood:                 331.56
 No. Observations:                 120   AIC:                            -657.1
 Df Residuals:                     117   BIC:                            -648.8
 Df Model:                           2                                         
@@ -1037,7 +1037,7 @@ Dep. Variable:                      y   R-squared:                       0.908
 Model:                            OLS   Adj. R-squared:                  0.904
 Method:                 Least Squares   F-statistic:                     282.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.75e-58
-Time:                        01:17:05   Log-Likelihood:                 344.14
+Time:                        02:20:22   Log-Likelihood:                 344.14
 No. Observations:                 120   AIC:                            -678.3
 Df Residuals:                     115   BIC:                            -664.3
 Df Model:                           4                                         
@@ -1067,7 +1067,7 @@ Dep. Variable:                      y   R-squared:                       0.908
 Model:                            OLS   Adj. R-squared:                  0.904
 Method:                 Least Squares   F-statistic:                     207.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.20e-51
-Time:                        01:17:05   Log-Likelihood:                 344.14
+Time:                        02:20:22   Log-Likelihood:                 344.14
 No. Observations:                 120   AIC:                            -678.3
 Df Residuals:                     115   BIC:                            -664.3
 Df Model:                           4                                         
@@ -1101,7 +1101,7 @@ Dep. Variable:                      y   R-squared:                       0.873
 Model:                            OLS   Adj. R-squared:                  0.872
 Method:                 Least Squares   F-statistic:                     810.2
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.10e-54
-Time:                        01:17:05   Log-Likelihood:                 323.92
+Time:                        02:20:22   Log-Likelihood:                 323.92
 No. Observations:                 120   AIC:                            -643.8
 Df Residuals:                     118   BIC:                            -638.3
 Df Model:                           1                                         
@@ -1128,7 +1128,7 @@ Dep. Variable:                      y   R-squared:                       0.873
 Model:                            OLS   Adj. R-squared:                  0.872
 Method:                 Least Squares   F-statistic:                     195.3
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           8.76e-27
-Time:                        01:17:05   Log-Likelihood:                 323.92
+Time:                        02:20:22   Log-Likelihood:                 323.92
 No. Observations:                 120   AIC:                            -643.8
 Df Residuals:                     118   BIC:                            -638.3
 Df Model:                           1                                         
@@ -1159,7 +1159,7 @@ Dep. Variable:                      y   R-squared:                       0.877
 Model:                            OLS   Adj. R-squared:                  0.875
 Method:                 Least Squares   F-statistic:                     418.7
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.73e-54
-Time:                        01:17:05   Log-Likelihood:                 326.10
+Time:                        02:20:22   Log-Likelihood:                 326.10
 No. Observations:                 120   AIC:                            -646.2
 Df Residuals:                     117   BIC:                            -637.8
 Df Model:                           2                                         
@@ -1187,7 +1187,7 @@ Dep. Variable:                      y   R-squared:                       0.877
 Model:                            OLS   Adj. R-squared:                  0.875
 Method:                 Least Squares   F-statistic:                     184.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.23e-37
-Time:                        01:17:05   Log-Likelihood:                 326.10
+Time:                        02:20:22   Log-Likelihood:                 326.10
 No. Observations:                 120   AIC:                            -646.2
 Df Residuals:                     117   BIC:                            -637.8
 Df Model:                           2                                         
@@ -1219,7 +1219,7 @@ Dep. Variable:                      y   R-squared:                       0.893
 Model:                            OLS   Adj. R-squared:                  0.890
 Method:                 Least Squares   F-statistic:                     240.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.97e-55
-Time:                        01:17:05   Log-Likelihood:                 334.42
+Time:                        02:20:22   Log-Likelihood:                 334.42
 No. Observations:                 120   AIC:                            -658.8
 Df Residuals:                     115   BIC:                            -644.9
 Df Model:                           4                                         
@@ -1249,7 +1249,7 @@ Dep. Variable:                      y   R-squared:                       0.893
 Model:                            OLS   Adj. R-squared:                  0.890
 Method:                 Least Squares   F-statistic:                     140.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.61e-43
-Time:                        01:17:05   Log-Likelihood:                 334.42
+Time:                        02:20:22   Log-Likelihood:                 334.42
 No. Observations:                 120   AIC:                            -658.8
 Df Residuals:                     115   BIC:                            -644.9
 Df Model:                           4                                         
@@ -1283,7 +1283,7 @@ Dep. Variable:                      y   R-squared:                       0.849
 Model:                            OLS   Adj. R-squared:                  0.848
 Method:                 Least Squares   F-statistic:                     663.3
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.91e-50
-Time:                        01:17:05   Log-Likelihood:                 321.12
+Time:                        02:20:22   Log-Likelihood:                 321.12
 No. Observations:                 120   AIC:                            -638.2
 Df Residuals:                     118   BIC:                            -632.7
 Df Model:                           1                                         
@@ -1310,7 +1310,7 @@ Dep. Variable:                      y   R-squared:                       0.849
 Model:                            OLS   Adj. R-squared:                  0.848
 Method:                 Least Squares   F-statistic:                     334.2
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.22e-36
-Time:                        01:17:05   Log-Likelihood:                 321.12
+Time:                        02:20:22   Log-Likelihood:                 321.12
 No. Observations:                 120   AIC:                            -638.2
 Df Residuals:                     118   BIC:                            -632.7
 Df Model:                           1                                         
@@ -1341,7 +1341,7 @@ Dep. Variable:                      y   R-squared:                       0.851
 Model:                            OLS   Adj. R-squared:                  0.848
 Method:                 Least Squares   F-statistic:                     333.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.73e-49
-Time:                        01:17:05   Log-Likelihood:                 321.83
+Time:                        02:20:22   Log-Likelihood:                 321.83
 No. Observations:                 120   AIC:                            -637.7
 Df Residuals:                     117   BIC:                            -629.3
 Df Model:                           2                                         
@@ -1369,7 +1369,7 @@ Dep. Variable:                      y   R-squared:                       0.851
 Model:                            OLS   Adj. R-squared:                  0.848
 Method:                 Least Squares   F-statistic:                     215.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.47e-40
-Time:                        01:17:05   Log-Likelihood:                 321.83
+Time:                        02:20:22   Log-Likelihood:                 321.83
 No. Observations:                 120   AIC:                            -637.7
 Df Residuals:                     117   BIC:                            -629.3
 Df Model:                           2                                         
@@ -1401,7 +1401,7 @@ Dep. Variable:                      y   R-squared:                       0.868
 Model:                            OLS   Adj. R-squared:                  0.864
 Method:                 Least Squares   F-statistic:                     189.3
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.30e-49
-Time:                        01:17:05   Log-Likelihood:                 329.26
+Time:                        02:20:22   Log-Likelihood:                 329.26
 No. Observations:                 120   AIC:                            -648.5
 Df Residuals:                     115   BIC:                            -634.6
 Df Model:                           4                                         
@@ -1431,7 +1431,7 @@ Dep. Variable:                      y   R-squared:                       0.868
 Model:                            OLS   Adj. R-squared:                  0.864
 Method:                 Least Squares   F-statistic:                     178.4
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.47e-48
-Time:                        01:17:05   Log-Likelihood:                 329.26
+Time:                        02:20:22   Log-Likelihood:                 329.26
 No. Observations:                 120   AIC:                            -648.5
 Df Residuals:                     115   BIC:                            -634.6
 Df Model:                           4                                         
@@ -1465,7 +1465,7 @@ Dep. Variable:                      y   R-squared:                       0.861
 Model:                            OLS   Adj. R-squared:                  0.860
 Method:                 Least Squares   F-statistic:                     732.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.90e-52
-Time:                        01:17:05   Log-Likelihood:                 322.70
+Time:                        02:20:22   Log-Likelihood:                 322.70
 No. Observations:                 120   AIC:                            -641.4
 Df Residuals:                     118   BIC:                            -635.8
 Df Model:                           1                                         
@@ -1492,7 +1492,7 @@ Dep. Variable:                      y   R-squared:                       0.861
 Model:                            OLS   Adj. R-squared:                  0.860
 Method:                 Least Squares   F-statistic:                     210.0
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.86e-28
-Time:                        01:17:05   Log-Likelihood:                 322.70
+Time:                        02:20:22   Log-Likelihood:                 322.70
 No. Observations:                 120   AIC:                            -641.4
 Df Residuals:                     118   BIC:                            -635.8
 Df Model:                           1                                         
@@ -1523,7 +1523,7 @@ Dep. Variable:                      y   R-squared:                       0.864
 Model:                            OLS   Adj. R-squared:                  0.862
 Method:                 Least Squares   F-statistic:                     372.9
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.74e-51
-Time:                        01:17:05   Log-Likelihood:                 324.05
+Time:                        02:20:22   Log-Likelihood:                 324.05
 No. Observations:                 120   AIC:                            -642.1
 Df Residuals:                     117   BIC:                            -633.7
 Df Model:                           2                                         
@@ -1551,7 +1551,7 @@ Dep. Variable:                      y   R-squared:                       0.864
 Model:                            OLS   Adj. R-squared:                  0.862
 Method:                 Least Squares   F-statistic:                     186.5
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.11e-37
-Time:                        01:17:05   Log-Likelihood:                 324.05
+Time:                        02:20:22   Log-Likelihood:                 324.05
 No. Observations:                 120   AIC:                            -642.1
 Df Residuals:                     117   BIC:                            -633.7
 Df Model:                           2                                         
@@ -1583,7 +1583,7 @@ Dep. Variable:                      y   R-squared:                       0.890
 Model:                            OLS   Adj. R-squared:                  0.887
 Method:                 Least Squares   F-statistic:                     233.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.16e-54
-Time:                        01:17:05   Log-Likelihood:                 336.85
+Time:                        02:20:22   Log-Likelihood:                 336.85
 No. Observations:                 120   AIC:                            -663.7
 Df Residuals:                     115   BIC:                            -649.8
 Df Model:                           4                                         
@@ -1613,7 +1613,7 @@ Dep. Variable:                      y   R-squared:                       0.890
 Model:                            OLS   Adj. R-squared:                  0.887
 Method:                 Least Squares   F-statistic:                     139.3
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.98e-43
-Time:                        01:17:05   Log-Likelihood:                 336.85
+Time:                        02:20:22   Log-Likelihood:                 336.85
 No. Observations:                 120   AIC:                            -663.7
 Df Residuals:                     115   BIC:                            -649.8
 Df Model:                           4                                         
@@ -1647,7 +1647,7 @@ Dep. Variable:                      y   R-squared:                       0.810
 Model:                            OLS   Adj. R-squared:                  0.808
 Method:                 Least Squares   F-statistic:                     501.7
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.58e-44
-Time:                        01:17:05   Log-Likelihood:                 289.42
+Time:                        02:20:22   Log-Likelihood:                 289.42
 No. Observations:                 120   AIC:                            -574.8
 Df Residuals:                     118   BIC:                            -569.3
 Df Model:                           1                                         
@@ -1674,7 +1674,7 @@ Dep. Variable:                      y   R-squared:                       0.810
 Model:                            OLS   Adj. R-squared:                  0.808
 Method:                 Least Squares   F-statistic:                     114.2
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.72e-19
-Time:                        01:17:05   Log-Likelihood:                 289.42
+Time:                        02:20:22   Log-Likelihood:                 289.42
 No. Observations:                 120   AIC:                            -574.8
 Df Residuals:                     118   BIC:                            -569.3
 Df Model:                           1                                         
@@ -1705,7 +1705,7 @@ Dep. Variable:                      y   R-squared:                       0.818
 Model:                            OLS   Adj. R-squared:                  0.815
 Method:                 Least Squares   F-statistic:                     263.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.41e-44
-Time:                        01:17:05   Log-Likelihood:                 292.30
+Time:                        02:20:22   Log-Likelihood:                 292.30
 No. Observations:                 120   AIC:                            -578.6
 Df Residuals:                     117   BIC:                            -570.2
 Df Model:                           2                                         
@@ -1733,7 +1733,7 @@ Dep. Variable:                      y   R-squared:                       0.818
 Model:                            OLS   Adj. R-squared:                  0.815
 Method:                 Least Squares   F-statistic:                     128.6
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.91e-30
-Time:                        01:17:05   Log-Likelihood:                 292.30
+Time:                        02:20:22   Log-Likelihood:                 292.30
 No. Observations:                 120   AIC:                            -578.6
 Df Residuals:                     117   BIC:                            -570.2
 Df Model:                           2                                         
@@ -1765,7 +1765,7 @@ Dep. Variable:                      y   R-squared:                       0.835
 Model:                            OLS   Adj. R-squared:                  0.830
 Method:                 Least Squares   F-statistic:                     145.8
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.43e-44
-Time:                        01:17:05   Log-Likelihood:                 298.13
+Time:                        02:20:22   Log-Likelihood:                 298.13
 No. Observations:                 120   AIC:                            -586.3
 Df Residuals:                     115   BIC:                            -572.3
 Df Model:                           4                                         
@@ -1795,7 +1795,7 @@ Dep. Variable:                      y   R-squared:                       0.835
 Model:                            OLS   Adj. R-squared:                  0.830
 Method:                 Least Squares   F-statistic:                     79.14
 Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.07e-32
-Time:                        01:17:05   Log-Likelihood:                 298.13
+Time:                        02:20:22   Log-Likelihood:                 298.13
 No. Observations:                 120   AIC:                            -586.3
 Df Residuals:                     115   BIC:                            -572.3
 Df Model:                           4                                         
